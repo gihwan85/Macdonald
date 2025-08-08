@@ -1,0 +1,74 @@
+.mainCont {
+    background: #fbfbfb
+}
+
+.mainCont .titMain {
+    margin: 0 0 60px;
+    color: #292929;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1
+}
+
+.mainCont .whatsNew {
+    margin: 0 0 -35px -35px
+}
+
+.mainCont .whatsNew:after {
+    content: '';
+    display: block;
+    clear: both
+}
+
+.mainCont .whatsNew li {
+    float: left;
+    width: 366px;
+    height: 438px;
+    margin: 0 0 35px 35px
+}
+
+.mainCont .whatsNew li a {
+    display: block;
+    overflow: hidden;
+    height: 100%;
+    border-radius: 10px;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, .1)
+}
+
+.mainCont .whatsNew li .con {
+    padding: 24px 30px
+}
+
+.mainCont .whatsNew li .con .tit {
+    display: -webkit-box;
+    max-height: 118px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    font-size: 18px;
+    color: #292929;
+    font-weight: 500;
+    line-height: 1.7
+}
+
+.mainCont .whatsNew li.official a {
+    padding: 76px 50px;
+    color: #fff;
+    font-size: 28px;
+    border-color: #de0009;
+    background: #de0009
+}
+
+.mainCont .whatsNew li.official .tit {
+    display: block;
+    margin-bottom: 35px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #eb898e
+}
+
+.mainCont .whatsNew li.official .txt {
+    display: block;
+    font-weight: 400;
+    line-height: 1.4
+}

@@ -1,0 +1,136 @@
+/* footer */
+/* Footer 기본 스타일 */
+.footer {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+    background: #292929;
+}
+
+.footer .footArea {
+    padding: 45px 0 55px;
+    text-align: left;
+}
+
+.footer .footArea:after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+/* fUtil - 사이트맵 */
+.footer .fUtil {
+    float: left;
+    width: 190px;
+}
+
+.footer .fUtil li+li {
+    margin-top: 5px;
+}
+
+.footer .fUtil .privacy {
+    color: yellow;
+}
+
+/* fSns - SNS 아이콘 */
+.footer .fSns {
+    float: right;
+}
+
+.footer .fSns li {
+    float: left;
+    margin-left: 20px;
+}
+
+.footer .fSns a {
+    display: block;
+    width: 40px;
+    height: 40px;
+    overflow: hidden;
+    text-indent: -9999px;
+    background: url("../common/ico_sns.png") 0 0 no-repeat;
+}
+
+/* SNS 아이콘 위치 */
+.footer .fSns a.fb {
+    background-position: 0 0;
+}
+
+.footer .fSns a.ig {
+    background-position: 0 -40px;
+}
+
+.footer .fSns a.yt {
+    background-position: 0 -80px;
+}
+
+.footer .fSns a.ks {
+    background-position: 0 -120px;
+}
+
+/* 접근성 마크 */
+.footer .fSns .web_accessibility {
+    margin-top: -5px;
+}
+
+.footer .fSns .web_accessibility a {
+    width: 100px;
+    height: 71px;
+    text-indent: 0;
+    background: none;
+}
+
+.footer .fSns .web_accessibility a img {
+    width: 100%;
+    ;
+}
+
+/* 회사 정보 */
+.footer .fInfo {
+    float: left;
+    font-weight: 400;
+    opacity: 0.6;
+}
+
+.footer .fInfo .info li+li {
+    margin-top: 5px;
+}
+
+.footer .fInfo .copy {
+    margin-top: 5px;
+}
+
+/* ISMS 인증 */
+.footer .f_isms {
+    float: right;
+    width: 340px;
+    margin-top: 24px;
+}
+
+.footer .f_isms .icon {
+    float: left;
+    width: 60px;
+    background-color: #fff;
+    margin-right: 15px;
+    border-radius: 5px;
+}
+
+.footer .f_isms .icon img {
+    width: 100%;
+}
+
+.footer .f_isms p {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.footer .f_isms .date {
+    padding-top: 6px;
+}
+
+.footer .f_isms:after {
+    content: "";
+    display: block;
+    clear: both;
+}
